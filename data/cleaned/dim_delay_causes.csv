@@ -1,0 +1,9 @@
+delay_cause_id,delay_cause_name,cause_category,description
+DC01,On Time,None,Order delivered within or before promised SLA.
+DC02,Traffic Congestion,External,Road congestion or junction bottlenecks during transit.
+DC03,Kitchen Prep Delay,Operations,Restaurant preparation exceeded target kitchen SLA.
+DC04,Heavy Rain / Weather,External,Adverse weather conditions slowing rider dispatch or travel.
+DC05,Rider Shortage,Fleet,High order-to-rider ratio causing pickup wait time.
+DC06,Peak Hour Rush,Operations,Lunch/dinner surge across high-volume city zones.
+DC07,Long Distance,External,Extended delivery radius (> 8 km) increasing transit duration.
+DC08,Order Cancelled,Operations,Order cancelled prior to delivery completion.

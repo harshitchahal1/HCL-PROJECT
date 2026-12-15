@@ -1,0 +1,41 @@
+rider_id,rider_name,vehicle_type,experience_band,city,avg_speed_kmph
+RDR001,Karthik Sharma,Scooter,6-18 Months,Bengaluru,24.0
+RDR002,Vikram Patel,Scooter,6-18 Months,Hyderabad,22.1
+RDR003,Nitin Joshi,Scooter,6-18 Months,Mumbai,25.3
+RDR004,Imran Verma,Bike,18+ Months,Delhi NCR,28.1
+RDR005,Deepak Verma,Bike,18+ Months,Bengaluru,26.3
+RDR006,Vikram Sharma,Scooter,6-18 Months,Hyderabad,22.8
+RDR007,Manish Nair,Bike,18+ Months,Mumbai,26.2
+RDR008,Imran Verma,Scooter,<6 Months,Delhi NCR,22.7
+RDR009,Deepak Sharma,Bike,18+ Months,Bengaluru,24.8
+RDR010,Manish Sharma,Bike,18+ Months,Hyderabad,26.3
+RDR011,Deepak Khan,EV,18+ Months,Mumbai,22.7
+RDR012,Imran Nair,Scooter,18+ Months,Delhi NCR,21.2
+RDR013,Suresh Reddy,Bike,6-18 Months,Bengaluru,27.3
+RDR014,Manish Reddy,Scooter,6-18 Months,Hyderabad,22.5
+RDR015,Imran Khan,Bike,18+ Months,Mumbai,24.5
+RDR016,Deepak Nair,Scooter,<6 Months,Delhi NCR,24.6
+RDR017,Deepak Patel,Scooter,6-18 Months,Bengaluru,25.1
+RDR018,Rohan Yadav,Scooter,6-18 Months,Hyderabad,21.1
+RDR019,Arjun Verma,EV,<6 Months,Mumbai,20.0
+RDR020,Imran Reddy,Bike,<6 Months,Delhi NCR,26.9
+RDR021,Nitin Verma,Bike,6-18 Months,Bengaluru,27.3
+RDR022,Nitin Nair,Scooter,6-18 Months,Hyderabad,21.1
+RDR023,Nitin Patel,Bike,18+ Months,Mumbai,27.6
+RDR024,Manish Verma,Bike,18+ Months,Delhi NCR,27.9
+RDR025,Manish Khan,Bike,18+ Months,Bengaluru,25.6
+RDR026,Aarav Nair,EV,6-18 Months,Hyderabad,23.1
+RDR027,Deepak Reddy,Bike,18+ Months,Mumbai,26.1
+RDR028,Manish Reddy,Bike,18+ Months,Delhi NCR,27.5
+RDR029,Nitin Nair,Bike,18+ Months,Bengaluru,25.2
+RDR030,Deepak Yadav,Scooter,<6 Months,Hyderabad,22.7
+RDR031,Manish Nair,Scooter,6-18 Months,Mumbai,25.1
+RDR032,Imran Yadav,Scooter,6-18 Months,Delhi NCR,25.1
+RDR033,Karthik Patel,Bike,6-18 Months,Bengaluru,26.1
+RDR034,Arjun Reddy,Bike,18+ Months,Hyderabad,25.3
+RDR035,Karthik Verma,Scooter,6-18 Months,Mumbai,24.9
+RDR036,Karthik Joshi,Bike,18+ Months,Delhi NCR,25.5
+RDR037,Rohan Reddy,Bike,18+ Months,Bengaluru,28.1
+RDR038,Manish Verma,Bike,6-18 Months,Hyderabad,27.7
+RDR039,Nitin Patel,Bike,6-18 Months,Mumbai,27.8
+RDR040,Arjun Patel,Bike,18+ Months,Delhi NCR,25.2

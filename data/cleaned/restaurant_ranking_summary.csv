@@ -1,0 +1,21 @@
+restaurant_id,restaurant_name,city,zone,cuisine_type,price_tier,total_orders,delivered_orders,cancelled_orders,rated_orders,missing_ratings,rating_coverage_pct,avg_rating,bayesian_rating,avg_delivery_min,median_delivery_min,p90_delivery_min,on_time_orders,delayed_orders,extreme_delay_orders,otd_pct,total_revenue_inr,composite_score,rating_rank,speed_rank,composite_rank,is_top_10
+REST13,Sweet Crumb Bakery,Bengaluru,HSR Layout,Desserts,Mid-Range,73,71,2,66,5,92.96,4.65,4.515,29.87,26.0,44.0,62,9,1,87.32,42674.71,86.38,1,3,1,Y
+REST06,GreenBowl Organics,Mumbai,Powai,Healthy Bowls,Premium,72,69,3,67,2,97.1,4.53,4.419,30.7,26.0,53.0,58,11,1,84.06,67795.42,84.22,3,4,2,Y
+REST19,Udupi Tiffin Express,Bengaluru,Whitefield,South Indian,Budget,73,72,1,64,8,88.89,4.57,4.447,28.69,27.0,44.9,57,15,0,79.17,23905.35,83.36,2,1,3,Y
+REST09,Madras Filter Cafe,Bengaluru,Jayanagar,South Indian,Budget,73,70,3,65,5,92.86,4.5,4.392,29.23,27.0,48.1,56,14,0,80.0,23812.04,82.93,4,2,4,Y
+REST17,Gelato & Waffle Co.,Mumbai,Colaba,Desserts,Premium,73,71,2,69,2,97.18,4.4,4.315,31.13,26.0,54.0,54,17,1,76.06,74568.78,80.61,5,5,5,Y
+REST04,Urban Crust Pizzeria,Delhi NCR,Gurugram CyberHub,Pizza & Burgers,Mid-Range,73,70,3,66,4,94.29,4.4,4.312,35.39,33.0,53.5,51,19,0,72.86,42476.03,78.98,5,7,6,Y
+REST01,Spice Garden Bistro,Bengaluru,Indiranagar,North Indian,Mid-Range,73,69,4,65,4,94.2,4.37,4.286,38.36,36.0,55.6,49,20,0,71.01,41117.33,77.69,6,9,7,Y
+REST12,Dragon Flame Express,Hyderabad,Gachibowli,Chinese,Budget,73,71,2,64,7,90.14,4.17,4.123,35.17,32.0,54.0,52,19,0,73.24,22980.27,77.05,8,6,8,Y
+REST15,FitFuel Kitchen,Delhi NCR,Noida Sec 18,Healthy Bowls,Mid-Range,73,72,1,68,4,94.44,4.24,4.183,36.85,32.5,59.9,46,26,1,63.89,43761.9,74.65,7,8,9,Y
+REST08,Deccan Nizam Kitchen,Hyderabad,Banjara Hills,Biryani,Premium,73,72,1,68,4,94.44,4.09,4.06,47.22,43.0,67.0,40,32,1,55.56,74379.67,69.24,9,13,10,Y
+REST02,Biryani Blues Express,Hyderabad,Madhapur,Biryani,Mid-Range,72,68,4,64,4,94.12,3.99,3.977,42.4,38.0,65.0,38,30,0,55.88,40672.23,69.15,10,11,11,N
+REST10,BurgerCraft Co.,Mumbai,Andheri West,Pizza & Burgers,Budget,73,72,1,67,5,93.06,3.85,3.863,41.42,36.0,65.0,42,30,1,58.33,22220.6,68.78,11,10,12,N
+REST18,Capital Slice House,Delhi NCR,Rajouri Garden,Pizza & Burgers,Budget,73,70,3,66,4,94.29,3.58,3.643,42.84,40.0,70.0,38,32,0,54.29,23199.4,64.93,13,12,13,N
+REST03,Coastal Curry House,Mumbai,Bandra West,South Indian,Premium,72,68,4,63,5,92.65,3.79,3.816,48.04,46.0,69.9,34,34,0,50.0,73815.89,64.77,12,14,14,N
+REST16,Charminar Spice Hub,Hyderabad,Jubilee Hills,Biryani,Mid-Range,73,69,4,63,6,91.3,3.45,3.541,49.36,54.0,71.2,33,36,0,47.83,40566.45,60.9,15,16,15,N
+REST11,Saffron & Clay,Delhi NCR,Saket,North Indian,Premium,73,71,2,69,2,97.18,3.34,3.444,56.13,63.0,76.0,33,38,0,46.48,73078.44,58.41,16,17,16,N
+REST14,Bombay Street Wok,Mumbai,Lower Parel,Chinese,Mid-Range,72,68,4,64,4,94.12,3.46,3.548,48.75,53.5,67.3,25,43,1,36.76,42596.53,57.74,14,15,17,N
+REST20,Royal Kebab Factory,Hyderabad,Kondapur,North Indian,Mid-Range,73,70,3,65,5,92.86,3.09,3.246,56.64,61.0,76.0,24,46,1,34.29,42788.14,52.5,17,18,18,N
+REST07,Dilli Darbar Tandoor,Delhi NCR,Connaught Place,North Indian,Mid-Range,73,70,3,66,4,94.29,2.96,3.138,60.16,68.0,79.2,21,49,0,30.0,41952.67,49.49,18,20,19,N
+REST05,Wok & Roll Kitchen,Bengaluru,Koramangala,Chinese,Budget,73,72,1,63,9,87.5,2.92,3.113,57.25,63.5,78.8,20,52,0,27.78,25144.14,48.99,19,19,20,N

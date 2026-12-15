@@ -1,0 +1,6 @@
+restaurant_id,restaurant_name,delivered_orders,sum_delivery_min,manual_avg_delivery_min,rated_orders,sum_ratings,manual_avg_rating,on_time_orders,manual_otd_pct
+REST01,Spice Garden Bistro,69,2647,38.36,65,284.3,4.37,49,71.01
+REST02,Biryani Blues Express,68,2883,42.4,64,255.6,3.99,38,55.88
+REST03,Coastal Curry House,68,3267,48.04,63,238.8,3.79,34,50.0
+REST04,Urban Crust Pizzeria,70,2477,35.39,66,290.7,4.4,51,72.86
+REST05,Wok & Roll Kitchen,72,4122,57.25,63,184.1,2.92,20,27.78

@@ -1,0 +1,154 @@
+// ============================================================================
+// Project No. 19: Food Delivery Analysis
+// File: powerbi/dax_measures.dax
+// Purpose: DAX Measures for Restaurant Ranking, Delivery SLA & Delay Analysis
+// ============================================================================
+
+// --- Core Volume KPIs ---
+Total Orders = COUNTROWS('fact_food_orders')
+
+Delivered Orders =
+CALCULATE(
+    COUNTROWS('fact_food_orders'),
+    'fact_food_orders'[order_status] = "Delivered"
+)
+
+Cancelled Orders =
+CALCULATE(
+    COUNTROWS('fact_food_orders'),
+    'fact_food_orders'[order_status] = "Cancelled"
+)
+
+Cancellation Rate % =
+DIVIDE([Cancelled Orders], [Total Orders], 0)
+
+Total Revenue (INR) =
+CALCULATE(
+    SUM('fact_food_orders'[order_amount_inr]),
+    'fact_food_orders'[order_status] = "Delivered"
+)
+
+// --- Delivery Time & SLA KPIs ---
+Avg Delivery Time (Min) =
+CALCULATE(
+    AVERAGE('fact_food_orders'[actual_delivery_min]),
+    'fact_food_orders'[order_status] = "Delivered"
+)
+
+Median Delivery Time (Min) =
+CALCULATE(
+    MEDIAN('fact_food_orders'[actual_delivery_min]),
+    'fact_food_orders'[order_status] = "Delivered"
+)
+
+On-Time Orders =
+CALCULATE(
+    COUNTROWS('fact_food_orders'),
+    'fact_food_orders'[order_status] = "Delivered",
+    'fact_food_orders'[is_delayed] = "N"
+)
+
+Delayed Orders =
+CALCULATE(
+    COUNTROWS('fact_food_orders'),
+    'fact_food_orders'[order_status] = "Delivered",
+    'fact_food_orders'[is_delayed] = "Y"
+)
+
+On-Time Delivery % =
+DIVIDE([On-Time Orders], [Delivered Orders], 0)
+
+Delay Rate % =
+DIVIDE([Delayed Orders], [Delivered Orders], 0)
+
+Avg Delay Minutes (Delayed Only) =
+CALCULATE(
+    AVERAGE('fact_food_orders'[delay_minutes]),
+    'fact_food_orders'[order_status] = "Delivered",
+    'fact_food_orders'[is_delayed] = "Y"
+)
+
+Extreme Delay Orders (>= 90m) =
+CALCULATE(
+    COUNTROWS('fact_food_orders'),
+    'fact_food_orders'[order_status] = "Delivered",
+    'fact_food_orders'[is_extreme_delay] = "Y"
+)
+
+// --- Rating & Quality Coverage KPIs (NULL ratings excluded automatically) ---
+Rated Orders =
+CALCULATE(
+    COUNT('fact_food_orders'[customer_rating]),
+    'fact_food_orders'[order_status] = "Delivered",
+    NOT(ISBLANK('fact_food_orders'[customer_rating]))
+)
+
+Missing Rating Orders =
+[Delivered Orders] - [Rated Orders]
+
+Rating Coverage % =
+DIVIDE([Rated Orders], [Delivered Orders], 0)
+
+Avg Customer Rating =
+CALCULATE(
+    AVERAGE('fact_food_orders'[customer_rating]),
+    'fact_food_orders'[order_status] = "Delivered"
+)
+
+Global Avg Rating =
+CALCULATE(
+    AVERAGE('fact_food_orders'[customer_rating]),
+    ALL('dim_restaurants'),
+    'fact_food_orders'[order_status] = "Delivered"
+)
+
+Bayesian Weighted Rating =
+VAR v = [Rated Orders]
+VAR m = 15
+VAR r = [Avg Customer Rating]
+VAR c = [Global Avg Rating]
+RETURN
+IF(
+    v > 0,
+    DIVIDE(v, v + m) * r + DIVIDE(m, v + m) * c,
+    BLANK()
+)
+
+// --- Restaurant Composite Ranking & Top 10 Filter ---
+Restaurant Composite Score =
+VAR bayes = [Bayesian Weighted Rating]
+VAR otd = [On-Time Delivery %] * 100
+VAR speedScore = MAX(0, 100 - [Avg Delivery Time (Min)])
+RETURN
+IF(
+    [Delivered Orders] >= 20,
+    ROUND(0.55 * (bayes / 5 * 100) + 0.30 * otd + 0.15 * speedScore, 2),
+    BLANK()
+)
+
+Restaurant Composite Rank =
+IF(
+    [Delivered Orders] >= 20,
+    RANKX(
+        FILTER(ALLSELECTED('dim_restaurants'), [Delivered Orders] >= 20),
+        [Restaurant Composite Score],
+        ,
+        DESC,
+        DENSE
+    ),
+    BLANK()
+)
+
+Top 10 Flag =
+IF([Restaurant Composite Rank] <= 10 && NOT(ISBLANK([Restaurant Composite Rank])), "Top 10", "Others")
+
+// --- Delay Cause Share ---
+Delay Cause Share % =
+VAR currentDelayed = [Delayed Orders]
+VAR totalDelayed =
+    CALCULATE(
+        [Delayed Orders],
+        ALLSELECTED('dim_delay_causes')
+    )
+RETURN
+DIVIDE(currentDelayed, totalDelayed, 0)

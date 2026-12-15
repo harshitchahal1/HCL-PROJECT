@@ -1,0 +1,128 @@
+order_id,issue_type,severity,field,raw_value,action_taken
+ORD000151,ORDER_ID_WHITESPACE_CASE_NORMALIZED,Low,order_id,' ord000151 ',Normalized to ORD000151
+ORD000301,ORDER_ID_WHITESPACE_CASE_NORMALIZED,Low,order_id,' ord000301 ',Normalized to ORD000301
+ORD000451,ORDER_ID_WHITESPACE_CASE_NORMALIZED,Low,order_id,' ord000451 ',Normalized to ORD000451
+ORD000010,EXACT_DUPLICATE_ORDER_DROPPED,Medium,order_id,ORD000010,"Dropped exact duplicate row, kept first occurrence"
+ORD000025,EXACT_DUPLICATE_ORDER_DROPPED,Medium,order_id,ORD000025,"Dropped exact duplicate row, kept first occurrence"
+ORD000040,EXACT_DUPLICATE_ORDER_DROPPED,Medium,order_id,ORD000040,"Dropped exact duplicate row, kept first occurrence"
+ORD000055,EXACT_DUPLICATE_ORDER_DROPPED,Medium,order_id,ORD000055,"Dropped exact duplicate row, kept first occurrence"
+ORD000089,EXACT_DUPLICATE_ORDER_DROPPED,Medium,order_id,ORD000089,"Dropped exact duplicate row, kept first occurrence"
+ORD000121,EXACT_DUPLICATE_ORDER_DROPPED,Medium,order_id,ORD000121,"Dropped exact duplicate row, kept first occurrence"
+ORD000211,EXACT_DUPLICATE_ORDER_DROPPED,Medium,order_id,ORD000211,"Dropped exact duplicate row, kept first occurrence"
+ORD000341,EXACT_DUPLICATE_ORDER_DROPPED,Medium,order_id,ORD000341,"Dropped exact duplicate row, kept first occurrence"
+ORD000471,EXACT_DUPLICATE_ORDER_DROPPED,Medium,order_id,ORD000471,"Dropped exact duplicate row, kept first occurrence"
+ORD000601,EXACT_DUPLICATE_ORDER_DROPPED,Medium,order_id,ORD000601,"Dropped exact duplicate row, kept first occurrence"
+ORD000751,EXACT_DUPLICATE_ORDER_DROPPED,Medium,order_id,ORD000751,"Dropped exact duplicate row, kept first occurrence"
+ORD000911,EXACT_DUPLICATE_ORDER_DROPPED,Medium,order_id,ORD000911,"Dropped exact duplicate row, kept first occurrence"
+ORD000151,EXACT_DUPLICATE_ORDER_DROPPED,Medium,order_id,ORD000151,"Dropped exact duplicate row, kept first occurrence"
+ORD000301,EXACT_DUPLICATE_ORDER_DROPPED,Medium,order_id,ORD000301,"Dropped exact duplicate row, kept first occurrence"
+ORD000451,EXACT_DUPLICATE_ORDER_DROPPED,Medium,order_id,ORD000451,"Dropped exact duplicate row, kept first occurrence"
+ORD000621,CONFLICTING_DUPLICATE_ORDER_RESOLVED,Medium,order_id,actual_delivery_min=28,Retained latest corrected record; superseded earlier row
+ORD000811,CONFLICTING_DUPLICATE_ORDER_RESOLVED,Medium,order_id,actual_delivery_min=41,Retained latest corrected record; superseded earlier row
+ORD999001,ORPHAN_FOREIGN_KEY_REJECTED,High,foreign_key,restaurant_id=REST99,Quarantined in rejected_orders.csv
+ORD999002,ORPHAN_FOREIGN_KEY_REJECTED,High,foreign_key,customer_id=CUST9999,Quarantined in rejected_orders.csv
+ORD000005,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000018,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000024,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000029,OUT_OF_RANGE_RATING_NULLIFIED,Medium,customer_rating,-1.5,Nullified out-of-range rating (valid range 1.0-5.0)
+ORD000039,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000053,MISSING_RATING_STANDARDIZED,Low,customer_rating,'-',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000062,CORRUPT_DELIVERY_TIME_REJECTED,High,actual_delivery_min,-15,Quarantined in rejected_orders.csv (outside 1..360 min bounds)
+ORD000065,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000080,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000088,EXTREME_DELIVERY_TIME_FLAGGED,Info,actual_delivery_min,148,Retained as legitimate tail delay with is_extreme_delay='Y'
+ORD000092,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000106,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000119,MISSING_RATING_STANDARDIZED,Low,customer_rating,'-',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000133,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000145,OUT_OF_RANGE_RATING_NULLIFIED,Medium,customer_rating,6.8,Nullified out-of-range rating (valid range 1.0-5.0)
+ORD000148,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000162,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000175,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000189,MISSING_RATING_STANDARDIZED,Low,customer_rating,'-',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000194,CORRUPT_DELIVERY_TIME_REJECTED,High,actual_delivery_min,0,Quarantined in rejected_orders.csv (outside 1..360 min bounds)
+ORD000204,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000215,EXTREME_DELIVERY_TIME_FLAGGED,Info,actual_delivery_min,165,Retained as legitimate tail delay with is_extreme_delay='Y'
+ORD000220,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000235,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000249,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000278,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000292,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000307,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000313,OUT_OF_RANGE_RATING_NULLIFIED,Medium,customer_rating,9.0,Nullified out-of-range rating (valid range 1.0-5.0)
+ORD000322,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000337,MISSING_RATING_STANDARDIZED,Low,customer_rating,'-',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000353,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000377,EXTREME_DELIVERY_TIME_FLAGGED,Info,actual_delivery_min,132,Retained as legitimate tail delay with is_extreme_delay='Y'
+ORD000385,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000400,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000403,CORRUPT_DELIVERY_TIME_REJECTED,High,actual_delivery_min,999,Quarantined in rejected_orders.csv (outside 1..360 min bounds)
+ORD000410,EXTREME_DELIVERY_TIME_FLAGGED,Info,actual_delivery_min,205,Retained as legitimate tail delay with is_extreme_delay='Y'
+ORD000416,MISSING_RATING_STANDARDIZED,Low,customer_rating,'-',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000432,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000448,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000463,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000479,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000494,MISSING_RATING_STANDARDIZED,Low,customer_rating,'-',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000510,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000519,OUT_OF_RANGE_RATING_NULLIFIED,Medium,customer_rating,0.0,Nullified out-of-range rating (valid range 1.0-5.0)
+ORD000525,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000541,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000556,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000572,MISSING_RATING_STANDARDIZED,Low,customer_rating,'-',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000587,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000603,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000613,EXTREME_DELIVERY_TIME_FLAGGED,Info,actual_delivery_min,195,Retained as legitimate tail delay with is_extreme_delay='Y'
+ORD000619,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000650,MISSING_RATING_STANDARDIZED,Low,customer_rating,'-',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000665,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000681,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000696,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000712,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000728,MISSING_RATING_STANDARDIZED,Low,customer_rating,'-',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000743,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000759,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000774,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000786,CORRUPT_DELIVERY_TIME_REJECTED,High,actual_delivery_min,612,Quarantined in rejected_orders.csv (outside 1..360 min bounds)
+ORD000790,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000805,MISSING_RATING_STANDARDIZED,Low,customer_rating,'-',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000820,EXTREME_DELIVERY_TIME_FLAGGED,Info,actual_delivery_min,171,Retained as legitimate tail delay with is_extreme_delay='Y'
+ORD000821,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000836,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000852,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000868,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000883,MISSING_RATING_STANDARDIZED,Low,customer_rating,'-',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000899,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000914,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000930,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000945,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000946,EXTREME_DELIVERY_TIME_FLAGGED,Info,actual_delivery_min,210,Retained as legitimate tail delay with is_extreme_delay='Y'
+ORD000961,MISSING_RATING_STANDARDIZED,Low,customer_rating,'-',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000976,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD000992,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001007,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001023,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001038,MISSING_RATING_STANDARDIZED,Low,customer_rating,'-',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001054,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001069,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001085,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001100,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001116,MISSING_RATING_STANDARDIZED,Low,customer_rating,'-',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001131,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001147,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001162,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001178,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001209,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001224,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001240,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001255,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001271,MISSING_RATING_STANDARDIZED,Low,customer_rating,'-',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001286,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001302,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001317,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001333,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001364,MISSING_RATING_STANDARDIZED,Low,customer_rating,'',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001379,MISSING_RATING_STANDARDIZED,Low,customer_rating,'NA',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001394,EXTREME_DELIVERY_TIME_FLAGGED,Info,actual_delivery_min,115,Retained as legitimate tail delay with is_extreme_delay='Y'
+ORD001395,MISSING_RATING_STANDARDIZED,Low,customer_rating,'N/A',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
+ORD001410,MISSING_RATING_STANDARDIZED,Low,customer_rating,'null',Set to NULL with rating_missing_flag='Y' (excluded from rating avg)
